@@ -1,7 +1,7 @@
-LinkedIn How To: Create a Job Posting in LinkedIn Recruiter
+**LinkedIn How To: Create a Job Posting in LinkedIn Recruiter**
 
 
-1. Make sure you have the job description from the Mapbox Careers Page
+1. Make sure you have the job description from the [Mapbox Careers Page](https://www.mapbox.com/careers/)
 2. Log into your LinkedIn Account & click on “Recruiter” in the top right corner 
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_354189D907D2B001BC38850D7E0FD21FF3987F118C7B94A8CE89761E5E3BDB33_1534525507536_Screen+Shot+2018-08-17+at+10.04.33+AM.png)
 
